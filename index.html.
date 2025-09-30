@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación Digital</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fce4ec;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #d81b60;
+    }
+    p {
+      color: #880e4f;
+      font-size: 18px;
+    }
+    .boton {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #d81b60;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Invitación Especial 🎉</h1>
+  <p>Estás invitado a la fiesta de cumpleaños de Carla</p>
+  <p>📅 Fecha: 10 de Octubre 2025</p>
+  <p>⏰ Hora: 6:00 PM</p>
+  <p>📍 Lugar: Casa de Carla, Santa Cruz</p>
+  <a href="#" class="boton">Confirmar asistencia</a>
+</body>
+</html>
